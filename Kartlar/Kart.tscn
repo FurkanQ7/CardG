@@ -1,0 +1,52 @@
+[gd_scene load_steps=3 format=3 uid="uid://ctoiyv64u6q0q"]
+
+[ext_resource type="Script" uid="uid://d1ui23ukbe2a4" path="res://Kartlar/kart.gd" id="1_vb87g"]
+[ext_resource type="Resource" uid="uid://blwhs1ue153l2" path="res://Kartlar/5hasarS1_1.tres" id="2_iigxm"]
+
+[node name="Kart" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 20.0
+offset_right = -897.0
+offset_bottom = -278.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vb87g")
+kart_verisi = ExtResource("2_iigxm")
+
+[node name="birlikGorseli" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 250.0
+offset_bottom = 350.0
+
+[node name="IsimLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 287.0
+offset_right = 207.0
+offset_bottom = 333.0
+
+[node name="TurSimgesi" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 16.0
+offset_right = 232.0
+offset_bottom = 56.0
+
+[node name="DegerLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 15.0
+offset_right = 71.0
+offset_bottom = 38.0
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 264.0
+offset_right = 242.0
+offset_bottom = 350.0
+color = Color(0.078431375, 0.078431375, 0.078431375, 0.56078434)

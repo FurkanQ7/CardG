@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3 uid="uid://blwhs1ue153l2"]
+
+[ext_resource type="Script" uid="uid://cvu6wskvt2jo8" path="res://Kartlar/CardData.gd" id="1_7fmkt"]
+
+[resource]
+script = ExtResource("1_7fmkt")
+kart_adi = "isim1"
+kart_turu = "type1"
+metadata/_custom_type_script = "uid://cvu6wskvt2jo8"
